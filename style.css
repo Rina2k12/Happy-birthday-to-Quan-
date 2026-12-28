@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 50% 45%,
+    #ffffff 0%,
+    #f3faff 40%,
+    #e5f4fc 75%,
+    #d9edf8 100%
+  );
+  font-family: 'Quicksand', sans-serif;
+  color: #47758d;
+}
+
+h1 {
+  position: fixed;
+  top: 24px;
+  width: 100%;
+  text-align: center;
+  font-family: 'Fredoka', cursive, sans-serif;
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  font-weight: 600;
+  color: #47758d;
+  z-index: 3;
+  pointer-events: none;
+  text-shadow: 0 2px 8px rgba(255, 255, 255, 0.9);
+}
+
+.hint {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #7299aa;
+  z-index: 3;
+  pointer-events: none;
+}
+
+#mBtn {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #dceef5;
+  color: #56849b;
+  font-size: 1.25rem;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 4px 12px rgba(75, 135, 160, 0.08);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#mBtn.off {
+  opacity: 0.4;
+}
+
+#mBtn:hover {
+  transform: scale(1.08);
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+}
+
+.ov {
+  position: fixed;
+  inset: 0;
+  background: rgba(54, 91, 110, 0.25);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.ov.show {
+  display: flex;
+}
+
+.card {
+  background: #ffffff;
+  max-width: 440px;
+  width: 100%;
+  border-radius: 20px;
+  padding: 30px 24px;
+  text-align: center;
+  box-shadow: 0 16px 36px rgba(62, 105, 125, 0.12);
+  border: 1px solid #e8f4f9;
+}
+
+.card h2 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.45rem;
+  margin-bottom: 12px;
+  color: #47758d;
+}
+
+.card p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #7295a6;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.card button {
+  background: #a8d1e2;
+  color: #ffffff;
+  border: 0;
+  border-radius: 99px;
+  padding: 9px 28px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.card button:hover {
+  background: #82b8cf;
+  transform: scale(1.04);
+}
